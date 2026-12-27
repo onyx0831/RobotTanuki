@@ -5,7 +5,7 @@
 
 ## 検証
 
-.NET 9 SDK を使用し、以下はすべて [RobotTanuki/](RobotTanuki/README.md) で実行する。CI と同じ確認手順は次のとおり。
+.NET 11 SDK を使用し、以下はすべて [RobotTanuki/](RobotTanuki/README.md) で実行する。CI と同じ確認手順は次のとおり。
 
 ```bash
 dotnet restore
